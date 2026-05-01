@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "publishedAt": "2026-04-01",
+  "reviewCadence": "quarterly",
+  "materialEventTriggers": [
+    "Security incident (exploit, hack, bridge failure, smart contract vulnerability)",
+    "Regulatory change (new licensing, enforcement action, jurisdictional change)",
+    "Structural change (backing composition, custody, redemption mechanism, collateral model)",
+    "Audit completion (financial or smart contract)"
+  ],
+  "dimensions": [
+    {"key": "assetBackingQuality",  "name": "Asset Backing Quality",            "maxPoints": 25},
+    {"key": "proofOfReserves",      "name": "Proof of Reserves and Verification","maxPoints": 20},
+    {"key": "redeemability",        "name": "Redeemability",                    "maxPoints": 15},
+    {"key": "auditAndSecurity",     "name": "Audit and Security",               "maxPoints": 15},
+    {"key": "regulatoryAndLegal",   "name": "Regulatory and Legal Standing",    "maxPoints": 15},
+    {"key": "trackRecord",          "name": "Track Record",                     "maxPoints": 10}
+  ],
+  "tiers": [
+    {"tier": "T1", "name": "Physically-Backed RWA"},
+    {"tier": "T2", "name": "Treasury and Fiat-Backed"},
+    {"tier": "T3", "name": "Secured DeFi"},
+    {"tier": "T4", "name": "Synthetic and Structured"}
+  ],
+  "disclaimer": "The RWTS Trust Score is an analytical framework, not financial advice. It does not predict future performance, guarantee returns, or constitute a recommendation to buy, sell, or hold any asset."
+}
